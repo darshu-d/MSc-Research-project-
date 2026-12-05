@@ -10,8 +10,6 @@ Clinical trials often measure several outcomes, such as death and disease progre
 - **net benefit** (generalised pairwise comparisons);
 - **multi-state models**, which follow patients from stable disease to progression to death.
 
-📄 [Full report (PDF)](Report.pdf) · 🖼️ [Poster (PDF)](MSc_poster_template.pdf)
-
 ## Data: the SECOMBIT trial
 
 The data come from SECOMBIT, a randomised phase II trial in **209 patients with metastatic BRAF V600-mutated melanoma** (69 / 71 / 69 per arm). All three arms used the same two treatments in a different order:
